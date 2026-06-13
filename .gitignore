@@ -1,0 +1,26 @@
+# logs
+*.log
+logs/
+
+# node modules
+node_modules/
+
+# production output
+dist/
+dist-ssr/
+
+# local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# editor configs
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvsca*
+*.njsproj
+*.sln
+*.sw?
